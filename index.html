@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Millionaire or Broke? - Funny game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <div class="logo">
+          <img id="logo" src="folder/Sn.png" alt="Scriptune" onclick="goHome()">
+        </div>
+        <div class="gametitle">
+            <h1>Millionaire or Broke ?</h1>
+        </div>
+        <div class="MoreGames">
+            <button>More games</button>
+        </div>
+    </header>
+    <main>
+        <div class="content">
+            <label for="name">Name :</label>
+            <input required type="text">
+
+            <label for="age">Age :</label>
+            <input required type="number" maxlength="3" max="120" min="10">
+
+            <label for="gender">Gender :</label>
+           
+            <div class="box"> <input id="gender" type="radio" name="gender" value="Male" >  <span>Male</span> </div>
+             <div class="box"><input id="gender" type="radio" name="gender" value="Femmel">  <span>Female</span> </div>
+             <div class="box" id="box1"><input id="gender" type="radio" name="gender" value="Other">  <span>Other</span> </div>
+           
+
+            <label for="DreamCar">Dream Car :</label>
+            <input required type="text">
+
+            <label for="DreamCountry">Dream Country :</label>
+            <input required type="text">
+
+            <label for="colorfv" id="colorLabel">Favorite Color :</label>
+            <input required type="color"  id="color">
+
+            <input type="submit" value="See Futur" id="actionFutur">
+        </div>
+        <img src="folder/test.png" id="anime" alt="animation">
+    </main>
+
+    <div class="container">
+        <div class="sildes">
+            <img src="folder/wedd1.jpg"  class="slide active">
+            <img src="folder/wedd2.jpg"  class="slide">
+            <img src="folder/wzdd3.jpg"  class="slide">
+        </div>
+        <button id="nxt" onclick="nextSilde()">❯</button>
+        <button id="prv">❮</button>
+    </div>
+    
+
+
+
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
